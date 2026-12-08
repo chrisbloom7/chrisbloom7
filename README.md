@@ -9,7 +9,7 @@ I'm a technical leader and craft-minded Rails engineer with 25+ years of experie
 ## What I'm working on
 
 - **[enumpath](https://github.com/chrisbloom7/enumpath):** a JSONPath-compatible Ruby gem for navigating nested objects.
-- **[annealing](https://github.com/3zcurdia/annealing):** a Ruby simulated annealing library I help maintain.
+- **[annealing](https://github.com/3zcurdia/annealing):** a Ruby simulated annealing library I help maintain, and a topic of [my RubyConf 2022 talk](https://www.youtube.com/watch?v=F86BTgXSBZc).
 - **[To Wit](https://github.com/chrisbloom7/to-wit):** a searchable catalog of your Claude Code conversations.
 - **[ai-tools](https://github.com/chrisbloom7/ai-tools):** a Claude Code plugin marketplace of personal workflow skills.
 
