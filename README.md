@@ -17,6 +17,6 @@ I also mentor early-career engineers, especially people without degrees and care
 
 ## Beyond the keyboard
 
-Husband, father, vegetarian, skeptic, humanist and nerd. Before software I was a machinist, landscaper, carpet installer and ski-resort crew member, and I played in metal and pop-punk bands. I'm in a happy return-to-craftsmanship phase, in code and in the physical world.
+Before software I was a machinist, landscaper, carpet installer and ski-resort crew member, and I played in metal and pop-punk bands. I'm in a happy return-to-craftsmanship phase, in code and in the physical world.
 
 💛 If my open-source work is useful to you, you can [sponsor it](https://github.com/sponsors/chrisbloom7).
